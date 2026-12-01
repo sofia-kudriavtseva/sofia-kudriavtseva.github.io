@@ -1,0 +1,1 @@
+import{t as e}from"./motion.DyzMP55a.js";document.addEventListener(`astro:page-load`,e);

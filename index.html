@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Софья Кудрявцева — UI/UX-дизайнер</title><link rel="alternate" hreflang="ru" href="/ru/"><link rel="alternate" hreflang="en" href="/en/"><script>(function(){const base = "/";
+
+      (function () {
+        var lang;
+        try {
+          lang = localStorage.getItem('lang');
+        } catch (e) {}
+        if (lang !== 'ru' && lang !== 'en') {
+          var list = navigator.languages || [navigator.language || 'ru'];
+          lang = 'en';
+          for (var i = 0; i < list.length; i++) {
+            var code = String(list[i]).toLowerCase().slice(0, 2);
+            if (code === 'ru' || code === 'uk' || code === 'be' || code === 'kk') { lang = 'ru'; break; }
+            if (code === 'en') break;
+          }
+        }
+        location.replace(base + lang + '/');
+      })();
+    })();</script><noscript><meta http-equiv="refresh" content="0; url=/ru/"></noscript></head><body><p><a href="/ru/">Русский</a> · <a href="/en/">English</a></p></body></html>
